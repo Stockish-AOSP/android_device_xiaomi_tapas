@@ -5,4 +5,5 @@
 #
 
 PRODUCT_MAKEFILES := \
+    $(LOCAL_DIR)/stockish_tapas.mk \
     $(LOCAL_DIR)/lineage_tapas.mk
